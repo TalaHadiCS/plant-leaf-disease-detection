@@ -1,0 +1,16 @@
+Image_Number,Image_Path,Actual_Class,Predicted_Class,KNN_Vote_Percent,Correct_Classification
+1,Tomato_Early_blight/932fabe0-247e-4e51-92d3-cd824fc6bc5d___RS_Erly.B 9540.JPG,Tomato_Early_blight,Tomato_Early_blight,66.6666666666667,1
+2,Tomato_Early_blight/6c3feee9-23a8-46c4-8ded-5b0ef2e49ff5___RS_Erly.B 9370.JPG,Tomato_Early_blight,Tomato_Late_blight,60,0
+3,Tomato_Early_blight/70ef2f0f-3070-443d-b94f-983b87b41791___RS_Erly.B 9385.JPG,Tomato_Early_blight,Tomato_Late_blight,53.3333333333333,0
+4,Tomato_Early_blight/c581e384-d3bd-4a55-a03a-761ebe1e4895___RS_Erly.B 7567.JPG,Tomato_Early_blight,Tomato_Early_blight,93.3333333333333,1
+5,Tomato_Early_blight/3b1caf5d-9b90-4adc-bde6-8a16af479f0a___RS_Erly.B 8270.JPG,Tomato_Early_blight,Tomato_Early_blight,93.3333333333333,1
+6,Tomato_Late_blight/c614e6d5-04cc-4846-9867-84c83961c5cf___GHLB2 Leaf 8617.JPG,Tomato_Late_blight,Tomato_Late_blight,100,1
+7,Tomato_Late_blight/9a4627a2-053d-443b-9135-7c1a913b63c4___GHLB Leaf 25.1 Day 12.JPG,Tomato_Late_blight,Tomato_Late_blight,73.3333333333333,1
+8,Tomato_Late_blight/037c55c7-6e33-4b8d-af05-4d555f4e658e___GHLB_PS Leaf 42.1 Day 18.jpg,Tomato_Late_blight,Tomato_Late_blight,53.3333333333333,1
+9,Tomato_Late_blight/918d106d-a453-4c44-80b4-601be91a0896___GHLB2 Leaf 159.1.JPG,Tomato_Late_blight,Tomato_Late_blight,100,1
+10,Tomato_Late_blight/e96512ac-0b63-4476-b7cf-aca6ca084853___RS_Late.B 5082.JPG,Tomato_Late_blight,Tomato_Late_blight,60,1
+11,Tomato_healthy/d688345e-4491-4f31-b2f4-d9111a12c2dd___GH_HL Leaf 288.JPG,Tomato_healthy,Tomato_healthy,100,1
+12,Tomato_healthy/8e4af6b9-0f8a-48ad-ade6-4e1fff6d4bbf___RS_HL 0606.JPG,Tomato_healthy,Tomato_healthy,100,1
+13,Tomato_healthy/f4d64977-50b0-4967-87cf-95f282f287d4___RS_HL 0554.JPG,Tomato_healthy,Tomato_healthy,100,1
+14,Tomato_healthy/9c3ad610-7677-4f3c-9646-88069e0c61cb___GH_HL Leaf 449.2.JPG,Tomato_healthy,Tomato_healthy,100,1
+15,Tomato_healthy/e2cd8a78-ae65-4743-9ecf-839647cac550___RS_HL 9833.JPG,Tomato_healthy,Tomato_healthy,100,1

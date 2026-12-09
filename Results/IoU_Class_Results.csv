@@ -1,0 +1,4 @@
+Class,Number_of_Images,Mean_IoU_Percent
+Tomato_Early_blight,5,74.7976544836385
+Tomato_Late_blight,5,68.2591329422921
+Tomato_healthy,5,91.8798688709696
