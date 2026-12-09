@@ -290,3 +290,176 @@ Project documentation is organized in the Documentation folder.
 The PlantVillage Dataset was used for image processing, model training, and performance evaluation.
 
 This project was developed for academic and educational purposes as part of a Computer Vision course.
+
+---
+
+## Web Application – Plant Health AI
+
+As an additional project enhancement, an interactive web application was developed using Python, Streamlit, and MATLAB Engine API.
+
+The application allows users to upload tomato leaf images, perform image processing, and detect plant diseases using the trained Optimized KNN model.
+
+### Web Application Features
+
+- Interactive and user-friendly interface.
+- Image upload supporting JPG, JPEG, and PNG formats.
+- Automatic image preprocessing.
+- HSV-based image segmentation.
+- Color, texture, and shape feature extraction.
+- Optimized KNN disease classification.
+- Visualization of leaf boundaries.
+- Display of classification results and KNN vote scores.
+- Downloadable analysis report and processed images in ZIP format.
+- Color-coded classification results.
+
+### Supported Classes
+
+| Class | Description |
+|---|---|
+| Healthy | Healthy tomato leaf |
+| Early Blight | Tomato leaf affected by Early Blight |
+| Late Blight | Tomato leaf affected by Late Blight |
+
+### Model Performance
+
+| Metric | Value |
+|---|---|
+| Dataset Images | 4,500 |
+| Training Images Before Augmentation | 3,600 |
+| Testing Images | 900 |
+| Optimized K | 15 |
+| Model Test Accuracy | 83.67% |
+| Supported Classes | 3 |
+
+### Technologies Used
+
+- Python 3.14.7
+- Streamlit 1.68.0
+- MATLAB R2026b
+- MATLAB Engine API for Python
+- Pillow
+- Image Processing Toolbox
+- Statistics and Machine Learning Toolbox
+
+### System Workflow
+
+1. Upload a tomato leaf image.
+2. Resize and preprocess the image.
+3. Apply HSV segmentation.
+4. Extract color, texture, and shape features.
+5. Normalize the extracted features.
+6. Classify the image using Optimized KNN.
+7. Display classification results and processing stages.
+8. Download the analysis report.
+
+### Web Application Screenshots
+
+#### 1. Home Page
+
+![Home Page](Web_Application/Screenshots/Home_Page.png)
+
+The main interface displays project information, model performance, supported disease classes, and the image upload section.
+
+#### 2. Healthy Leaf Classification
+
+![Healthy Result](Web_Application/Screenshots/Healthy_Result.png)
+
+![Healthy Pipeline](Web_Application/Screenshots/Healthy_Pipeline.png)
+
+The model predicted a healthy tomato leaf with a KNN vote score of 100%.
+
+#### 3. Early Blight Classification
+
+![Early Blight Result](Web_Application/Screenshots/Early_Blight_Result.png)
+
+![Early Blight Pipeline](Web_Application/Screenshots/Early_Blight_Pipeline.png)
+
+The model predicted Early Blight with a KNN vote score of 100%.
+
+#### 4. Late Blight Classification
+
+![Late Blight Result](Web_Application/Screenshots/Late_Blight_Result.png)
+
+![Late Blight Pipeline](Web_Application/Screenshots/Late_Blight_Pipeline.png)
+
+The model predicted Late Blight with a KNN vote score of 80%.
+
+#### 5. Download Analysis Report
+
+![Download Report](Web_Application/Screenshots/Download_Report.png)
+
+The application allows users to download a ZIP archive containing:
+
+- Analysis_Report.txt
+- original.png
+- preprocessed.png
+- mask.png
+- segmented.png
+- boundary.png
+
+### How to Run the Web Application
+
+#### Prerequisites
+
+- Python 3.14.7
+- MATLAB R2026b
+- Image Processing Toolbox
+- Statistics and Machine Learning Toolbox
+- MATLAB Engine API for Python
+- Trained Optimized KNN model
+
+#### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/TalaHadiCS/plant-leaf-disease-detection.git
+cd plant-leaf-disease-detection
+```
+
+#### Step 2: Install Required Libraries
+
+```bash
+python -m pip install -r Web_Application/requirements.txt
+```
+
+#### Step 3: Run the Application
+
+```bash
+python -m streamlit run Web_Application/app.py
+```
+
+#### Step 4: Open the Application
+
+Open the following address in your browser:
+
+http://localhost:8501
+
+Upload a tomato leaf image and click **Analyze Leaf** to start the classification process.
+
+### Web Application Files
+
+- `Web_Application/app.py`: Streamlit web interface.
+- `Web_Application/requirements.txt`: Required Python libraries.
+- `Web_Application/Screenshots/`: Web application screenshots.
+- `MATLAB_Code/Web_Disease_Detection.m`: MATLAB image processing and classification function.
+- `Models/Optimized_KNN_Model.mat`: Trained Optimized KNN model.
+
+### Limitations
+
+- The application currently supports three tomato leaf classes.
+- HSV segmentation may exclude severely damaged or discolored leaf regions.
+- Predictions may be less reliable for images outside the training dataset.
+- KNN vote scores are not guaranteed probabilities of disease.
+- The application currently runs locally and requires MATLAB.
+
+### Additional Project Contributions
+
+The project includes the following additional enhancements:
+
+- Public GitHub repository with source code and documentation.
+- Interactive web application integrating Python and MATLAB.
+- Visual image processing pipeline.
+- Downloadable classification reports and processed images.
+
+These enhancements improve the usability, accessibility, reproducibility, and practical demonstration of the proposed computer vision system.
+
+---
